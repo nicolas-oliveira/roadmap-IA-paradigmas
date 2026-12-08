@@ -13,7 +13,7 @@
 ### UFV e Machine Learning A–Z nesta semana
 
 - **UFV:** [ELT571](../ufv/ELT571.md), pp. 8–11, para a ideia de representação simbólica. A leitura de ILP desta semana é o complemento específico.
-- **[Machine Learning A–Z](../ufv/MACHINE-LEARNING-A-Z.md):** Aprendizagem por regras e, opcionalmente, Apriori/ECLAT para ver outro sentido de «regra». Associação entre itens não é uma regra lógica com conhecimento de fundo.
+- **[Machine Learning A–Z](../ufv/MACHINE-LEARNING-A-Z.md):** **Seção 6, aula 65, e seção 17, aulas 203–207 como extensão.** Compare três sentidos de regra: uma regra de classificação, uma associação medida em compras e uma relação aprendida com conhecimento de fundo. A UFV e o notebook guiam a última.
 - **Antes de marcar como feita:** Dê um exemplo que uma hipótese cobre e um negativo que a elimina; diga qual fato de fundo fez diferença.
 
 Se já começou o assunto, pule só a parte que consegue demonstrar sem consultar e faça a prática que ficou pendente. As páginas são físicas, no volume consolidado quando indicado; ELT573 usa a apostila separada.

@@ -8,12 +8,12 @@ Este repositório contém um plano de estudo guiado de 12 semanas, dividido nos 
 - Semanas 5-8: IA Conexionista
 - Semanas 9-12: IA Evolucionária
 
-Cada pasta semanal tem um caminho de estudo, uma nota de teoria e um notebook executável com Python 3. Cada semana combina leitura da UFV com um exercício do Machine Learning A–Z, mesmo quando o curso serve só de apoio prático. Se você já começou, retome no primeiro conceito que não consegue demonstrar sem consultar. Os laboratórios são pequenos e independem de GPU, downloads de dados ou bibliotecas externas.
+Cada pasta semanal tem um caminho de estudo, uma nota de teoria e um notebook executável com Python 3. Cada semana combina a base da UFV com uma aula ou prática específica do Machine Learning A a Z. Nas semanas em que o curso não ensina o mesmo assunto, o roteiro diz o que aproveitar como comparação em vez de fingir que as duas fontes são equivalentes. Se você já começou, retome no primeiro conceito que não consegue demonstrar sem consultar. Os laboratórios são pequenos e independem de GPU, downloads de dados ou bibliotecas externas.
 
 ## Do zero ao avançado com a UFV
 
 - [Roteiro por disciplina](ufv/README.md): ELT571 a ELT579, mais ELT500, com práticas e critérios de conclusão.
-- [Machine Learning A–Z](ufv/MACHINE-LEARNING-A-Z.md): exercícios complementares alinhados às ELTs.
+- [Machine Learning A–Z](ufv/MACHINE-LEARNING-A-Z.md): o que cada curso acrescenta, com números de aulas e práticas por disciplina.
 - [Projeto integrador](ufv/PROJETO-INTEGRADOR.md): do baseline à demonstração reproduzível.
 - [Suplemento de LLMs](ufv/LLMS.md): avaliação, recuperação de fontes, ferramentas e papéis.
 

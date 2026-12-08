@@ -13,7 +13,7 @@
 ### UFV e Machine Learning A–Z nesta semana
 
 - **UFV:** [ELT575](../ufv/ELT575.md), pp. 186–192. Escolha um tema de treino: gradientes, otimizadores ou regularização.
-- **[Machine Learning A–Z](../ufv/MACHINE-LEARNING-A-Z.md):** Redes neurais artificiais e avaliação. Reaproveite o problema, mude um hiperparâmetro e registre a perda de validação.
+- **[Machine Learning A–Z](../ufv/MACHINE-LEARNING-A-Z.md):** **Seção 10, aulas 118–125 e 130; seção 11, aula 142.** Compare a perda mantendo dados e inicialização fixos. Mude só a taxa ou o otimizador. O gradiente indica uma direção local; não garante o mínimo global.
 - **Antes de marcar como feita:** Explique qual hipótese separa o efeito da taxa de aprendizado do efeito do otimizador.
 
 Se já começou o assunto, pule só a parte que consegue demonstrar sem consultar e faça a prática que ficou pendente. As páginas são físicas, no volume consolidado quando indicado; ELT573 usa a apostila separada.

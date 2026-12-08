@@ -13,7 +13,7 @@
 ### UFV e Machine Learning A–Z nesta semana
 
 - **UFV:** [ELT571](../ufv/ELT571.md), pp. 5–11. Comece pela diferença entre reconhecer um comportamento inteligente e explicar como ele foi obtido.
-- **[Machine Learning A–Z](../ufv/MACHINE-LEARNING-A-Z.md):** Pré-processamento. Pegue uma tabela pequena, descreva o que cada coluna representa e diga o que seria um bom resultado sem treinar nada.
+- **[Machine Learning A–Z](../ufv/MACHINE-LEARNING-A-Z.md):** **Seção 3, aulas 14 e 17–21.** No exemplo tabular, separe tipos de variável, nulos e o que se quer prever. Faça o mesmo numa tabela pequena antes de treinar.
 - **Antes de marcar como feita:** Explique a diferença entre problema, entrada, saída e métrica sem reler a apostila.
 
 Se já começou o assunto, pule só a parte que consegue demonstrar sem consultar e faça a prática que ficou pendente. As páginas são físicas, no volume consolidado quando indicado; ELT573 usa a apostila separada.

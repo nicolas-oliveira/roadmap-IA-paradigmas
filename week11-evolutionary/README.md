@@ -13,7 +13,7 @@
 ### UFV e Machine Learning A–Z nesta semana
 
 - **UFV:** [ELT574](../ufv/ELT574.md), pp. 150–154, para estudar sensibilidade à inicialização no K-means. Isso é analogia de otimização, não recozimento ou ACO.
-- **[Machine Learning A–Z](../ufv/MACHINE-LEARNING-A-Z.md):** Agrupamento e avaliação. Rode o K-means com mais de uma inicialização como contraste; no percurso do notebook, compare métodos com o mesmo orçamento.
+- **[Machine Learning A–Z](../ufv/MACHINE-LEARNING-A-Z.md):** **Seção 20, aulas 222–225, apenas como analogia.** Refaça o K-means com inicializações diferentes e registre a variação. No notebook, compare os métodos de busca com o mesmo orçamento. K-means não é um algoritmo evolucionário.
 - **Antes de marcar como feita:** Separe o que veio da inicialização, da vizinhança e do orçamento, sem afirmar que são algoritmos equivalentes.
 
 Se já começou o assunto, pule só a parte que consegue demonstrar sem consultar e faça a prática que ficou pendente. As páginas são físicas, no volume consolidado quando indicado; ELT573 usa a apostila separada.

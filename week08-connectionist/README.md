@@ -13,7 +13,7 @@
 ### UFV e Machine Learning A–Z nesta semana
 
 - **UFV:** [Suplemento de IA generativa](../ufv/LLMS.md), pp. 294–342, para modelos de linguagem e recuperação. Use a teoria desta semana para a mecânica de atenção.
-- **[Machine Learning A–Z](../ufv/MACHINE-LEARNING-A-Z.md):** PLN como baseline lexical. Compare exemplos com palavras semelhantes antes de testar vetores de sentenças. Isso não torna o A–Z um curso de Transformers.
+- **[Machine Learning A–Z](../ufv/MACHINE-LEARNING-A-Z.md):** **Seção 24, aulas 252–255.** Replique uma busca literal com spaCy e depois troque a frase por uma paráfrase sem o termo exato. Compare com os embeddings do laboratório. A busca lexical é o controle, não um modelo de atenção.
 - **Antes de marcar como feita:** Explique a diferença entre consulta, chave e valor e mostre um contraexemplo de similaridade puramente lexical.
 
 Se já começou o assunto, pule só a parte que consegue demonstrar sem consultar e faça a prática que ficou pendente. As páginas são físicas, no volume consolidado quando indicado; ELT573 usa a apostila separada.

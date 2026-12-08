@@ -13,7 +13,7 @@
 ### UFV e Machine Learning A–Z nesta semana
 
 - **UFV:** [ELT574](../ufv/ELT574.md), pp. 129–145, e [ELT575](../ufv/ELT575.md), pp. 186–192. Relembre o treino por gradiente antes de trocá-lo por busca.
-- **[Machine Learning A–Z](../ufv/MACHINE-LEARNING-A-Z.md):** Redes neurais artificiais e avaliação. Use uma rede pequena treinada de forma convencional como contraste; o treinamento evolutivo vem do notebook, não do curso.
+- **[Machine Learning A–Z](../ufv/MACHINE-LEARNING-A-Z.md):** **Seção 10, aulas 120–125 e 130.** Use treino por gradiente como referência da busca evolutiva por pesos. Fixe arquitetura, partição e métrica; registre quantas avaliações cada método consome.
 - **Antes de marcar como feita:** Diga se evoluiu pesos ou arquitetura, reporte o orçamento e compare o erro com o baseline por gradiente.
 
 Se já começou o assunto, pule só a parte que consegue demonstrar sem consultar e faça a prática que ficou pendente. As páginas são físicas, no volume consolidado quando indicado; ELT573 usa a apostila separada.

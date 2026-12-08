@@ -13,7 +13,7 @@
 ### UFV e Machine Learning A–Z nesta semana
 
 - **UFV:** [ELT573](../ufv/ELT573.md), material separado sobre árvores e avaliação. Não procure essa leitura no volume consolidado.
-- **[Machine Learning A–Z](../ufv/MACHINE-LEARNING-A-Z.md):** Árvores de decisão e avaliação de classificadores. Compare as regras do ID3 do notebook com as do classificador do curso.
+- **[Machine Learning A–Z](../ufv/MACHINE-LEARNING-A-Z.md):** **Seção 5, aulas 48–54, e seção 11, aulas 137–140.** Calcule a primeira divisão por ganho de informação no seu ID3 e compare com o exemplo de crédito. Depois use a mesma partição de dados para avaliar cada árvore.
 - **Antes de marcar como feita:** Mostre onde a árvore se dividiu, qual incerteza diminuiu e se o resultado se mantém fora do treino.
 
 Se já começou o assunto, pule só a parte que consegue demonstrar sem consultar e faça a prática que ficou pendente. As páginas são físicas, no volume consolidado quando indicado; ELT573 usa a apostila separada.

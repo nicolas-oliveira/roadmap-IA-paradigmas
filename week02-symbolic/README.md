@@ -13,7 +13,7 @@
 ### UFV e Machine Learning A–Z nesta semana
 
 - **UFV:** [ELT571](../ufv/ELT571.md), pp. 8–11, como panorama. A mecânica de encadeamento está na teoria desta semana.
-- **[Machine Learning A–Z](../ufv/MACHINE-LEARNING-A-Z.md):** Aprendizagem por regras, só como contraste: treine ou leia uma regra de classificação e compare com uma prova sobre fatos. O curso não substitui o laboratório de inferência.
+- **[Machine Learning A–Z](../ufv/MACHINE-LEARNING-A-Z.md):** **Seção 6, aulas 63–65, como contraste.** PRISM aprende uma regra de classificação a partir de registros. No notebook, encadeie fatos até uma conclusão e mostre por que uma coisa não substitui a outra.
 - **Antes de marcar como feita:** Trace a mesma conclusão para frente e para trás, e mostre onde um ciclo sem fato inicial para.
 
 Se já começou o assunto, pule só a parte que consegue demonstrar sem consultar e faça a prática que ficou pendente. As páginas são físicas, no volume consolidado quando indicado; ELT573 usa a apostila separada.

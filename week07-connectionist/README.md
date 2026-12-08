@@ -13,7 +13,7 @@
 ### UFV e Machine Learning A–Z nesta semana
 
 - **UFV:** [ELT575](../ufv/ELT575.md), pp. 193–203. Faça convolução e recorrência antes de ver transferência. Para dados visuais, veja também [ELT578](../ufv/ELT578.md), pp. 343–358.
-- **[Machine Learning A–Z](../ufv/MACHINE-LEARNING-A-Z.md):** Visão computacional e séries temporais. Use os exercícios como referência de aplicação; a escolha de CNN ou recorrência é explicada no roteiro da UFV e no laboratório.
+- **[Machine Learning A–Z](../ufv/MACHINE-LEARNING-A-Z.md):** **Seção 25, aulas 272–273, e seção 30, aulas 309–315.** Use a cascata como exemplo de detecção sem CNN e ARIMA ou Prophet como referência sem recorrência. A ELT575 ensina CNN e RNN; a ELT578 dá o contexto de visão. Para comparar previsão, mantenha o mesmo corte temporal.
 - **Antes de marcar como feita:** Calcule o tamanho de uma saída convolucional e mostre por que uma divisão temporal não deve usar o futuro no treino.
 
 Se já começou o assunto, pule só a parte que consegue demonstrar sem consultar e faça a prática que ficou pendente. As páginas são físicas, no volume consolidado quando indicado; ELT573 usa a apostila separada.

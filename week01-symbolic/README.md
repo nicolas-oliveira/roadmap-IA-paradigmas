@@ -13,7 +13,7 @@
 ### UFV e Machine Learning A–Z nesta semana
 
 - **UFV:** [ELT571](../ufv/ELT571.md), pp. 8–11. Use o panorama dos paradigmas para reconhecer quando uma regra explícita faz sentido.
-- **[Machine Learning A–Z](../ufv/MACHINE-LEARNING-A-Z.md):** Aprendizagem por regras. Compare uma regra que você escreveu com uma regra aprendida de exemplos; elas não têm a mesma origem.
+- **[Machine Learning A–Z](../ufv/MACHINE-LEARNING-A-Z.md):** **Seção 6, aulas 62–66.** Compare uma regra de crédito aprendida por OneR ou PRISM com uma escrita por você. A primeira vem de exemplos; a segunda, de uma premissa explícita.
 - **Antes de marcar como feita:** Mostre um caso que a regra não resolve e explique por que não saber é diferente de negar.
 
 Se já começou o assunto, pule só a parte que consegue demonstrar sem consultar e faça a prática que ficou pendente. As páginas são físicas, no volume consolidado quando indicado; ELT573 usa a apostila separada.

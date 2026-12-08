@@ -13,7 +13,7 @@
 ### UFV e Machine Learning A–Z nesta semana
 
 - **UFV:** [ELT574](../ufv/ELT574.md), pp. 129–145. Leia perceptron, Adaline e retropropagação; siga o cálculo, não só a definição.
-- **[Machine Learning A–Z](../ufv/MACHINE-LEARNING-A-Z.md):** Redes neurais artificiais. Compare o treino guiado do curso com o XOR do notebook, mantendo a distinção entre exercício e experimento.
+- **[Machine Learning A–Z](../ufv/MACHINE-LEARNING-A-Z.md):** **Seção 10, aulas 108–117.** Repita a soma ponderada e a ativação antes de usar bibliotecas. Use o XOR do notebook para mostrar o limite de uma fronteira linear e por que uma camada oculta faz diferença.
 - **Antes de marcar como feita:** Explique por que a reta não separa XOR e o que o teste controla ao comparar 2, 4 e 8 neurônios.
 
 Se já começou o assunto, pule só a parte que consegue demonstrar sem consultar e faça a prática que ficou pendente. As páginas são físicas, no volume consolidado quando indicado; ELT573 usa a apostila separada.
