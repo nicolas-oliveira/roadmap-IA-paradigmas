@@ -10,6 +10,14 @@
 
 **Você pode avançar quando:** Mostre os pesos, confira a invariância à permutação conjunta e explique por que o exemplo posicional não é uma implementação completa de Transformer.
 
+### UFV e Machine Learning A–Z nesta semana
+
+- **UFV:** [Suplemento de IA generativa](../ufv/LLMS.md), pp. 294–342, para modelos de linguagem e recuperação. Use a teoria desta semana para a mecânica de atenção.
+- **[Machine Learning A–Z](../ufv/MACHINE-LEARNING-A-Z.md):** PLN como baseline lexical. Compare exemplos com palavras semelhantes antes de testar vetores de sentenças. Isso não torna o A–Z um curso de Transformers.
+- **Antes de marcar como feita:** Explique a diferença entre consulta, chave e valor e mostre um contraexemplo de similaridade puramente lexical.
+
+Se já começou o assunto, pule só a parte que consegue demonstrar sem consultar e faça a prática que ficou pendente. As páginas são físicas, no volume consolidado quando indicado; ELT573 usa a apostila separada.
+
 **Próxima etapa:** [Semana 09: Uma busca genética precisa de comparação](../week09-evolutionary/README.md).
 
 Os objetivos e as leituras originais abaixo continuam valendo. As práticas com ferramentas ou conjuntos maiores ficam como extensão após o laboratório inicial.

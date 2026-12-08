@@ -8,7 +8,7 @@ Este repositório contém um plano de estudo guiado de 12 semanas, dividido nos 
 - Semanas 5-8: IA Conexionista
 - Semanas 9-12: IA Evolucionária
 
-Cada pasta semanal tem um caminho de estudo, uma nota de teoria e um notebook executável com Python 3. Comece pela introdução; os laboratórios são pequenos e independem de GPU, downloads de dados ou bibliotecas externas.
+Cada pasta semanal tem um caminho de estudo, uma nota de teoria e um notebook executável com Python 3. Cada semana combina leitura da UFV com um exercício do Machine Learning A–Z, mesmo quando o curso serve só de apoio prático. Se você já começou, retome no primeiro conceito que não consegue demonstrar sem consultar. Os laboratórios são pequenos e independem de GPU, downloads de dados ou bibliotecas externas.
 
 ## Do zero ao avançado com a UFV
 

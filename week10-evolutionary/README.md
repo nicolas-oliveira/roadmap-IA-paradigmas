@@ -10,6 +10,14 @@
 
 **Você pode avançar quando:** Entregue uma expressão, erro fora do treino e comparação com o baseline. Separe o objetivo com penalização da métrica de teste.
 
+### UFV e Machine Learning A–Z nesta semana
+
+- **UFV:** [ELT571](../ufv/ELT571.md), pp. 8–11, e [ELT573](../ufv/ELT573.md), regressão na fonte separada. Evoluir uma expressão é o conteúdo específico desta semana.
+- **[Machine Learning A–Z](../ufv/MACHINE-LEARNING-A-Z.md):** Regressão linear e avaliação. Use a regressão do curso como referência simples e compare com uma expressão evoluída nos mesmos dados.
+- **Antes de marcar como feita:** Mostre erro no teste e tamanho da expressão. Explique quando preferiria o modelo mais simples.
+
+Se já começou o assunto, pule só a parte que consegue demonstrar sem consultar e faça a prática que ficou pendente. As páginas são físicas, no volume consolidado quando indicado; ELT573 usa a apostila separada.
+
 **Próxima etapa:** [Semana 11: O que o método ganha com o mesmo orçamento?](../week11-evolutionary/README.md).
 
 Os objetivos e as leituras originais abaixo continuam valendo. As práticas com ferramentas ou conjuntos maiores ficam como extensão após o laboratório inicial.

@@ -10,6 +10,14 @@
 
 **Você pode avançar quando:** Diferencie o ganho da não linearidade do efeito de aumentar neurônios. Mostre pelo menos uma métrica fora do treino.
 
+### UFV e Machine Learning A–Z nesta semana
+
+- **UFV:** [ELT574](../ufv/ELT574.md), pp. 129–145. Leia perceptron, Adaline e retropropagação; siga o cálculo, não só a definição.
+- **[Machine Learning A–Z](../ufv/MACHINE-LEARNING-A-Z.md):** Redes neurais artificiais. Compare o treino guiado do curso com o XOR do notebook, mantendo a distinção entre exercício e experimento.
+- **Antes de marcar como feita:** Explique por que a reta não separa XOR e o que o teste controla ao comparar 2, 4 e 8 neurônios.
+
+Se já começou o assunto, pule só a parte que consegue demonstrar sem consultar e faça a prática que ficou pendente. As páginas são físicas, no volume consolidado quando indicado; ELT573 usa a apostila separada.
+
 **Próxima etapa:** [Semana 06: Gradientes e otimizadores sem trocar o problema](../week06-connectionist/README.md).
 
 Os objetivos e as leituras originais abaixo continuam valendo. As práticas com ferramentas ou conjuntos maiores ficam como extensão após o laboratório inicial.

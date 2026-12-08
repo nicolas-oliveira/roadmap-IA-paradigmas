@@ -10,6 +10,14 @@
 
 **Você pode avançar quando:** Explique por que a mesma acurácia pode esconder custos diferentes e diga quais casos ninguém deveria automatizar.
 
+### UFV e Machine Learning A–Z nesta semana
+
+- **UFV:** [ELT571](../ufv/ELT571.md), pp. 5–11. Comece pela diferença entre reconhecer um comportamento inteligente e explicar como ele foi obtido.
+- **[Machine Learning A–Z](../ufv/MACHINE-LEARNING-A-Z.md):** Pré-processamento. Pegue uma tabela pequena, descreva o que cada coluna representa e diga o que seria um bom resultado sem treinar nada.
+- **Antes de marcar como feita:** Explique a diferença entre problema, entrada, saída e métrica sem reler a apostila.
+
+Se já começou o assunto, pule só a parte que consegue demonstrar sem consultar e faça a prática que ficou pendente. As páginas são físicas, no volume consolidado quando indicado; ELT573 usa a apostila separada.
+
 **Próxima etapa:** [Semana 01: Regras explícitas e evidência incompleta](../week01-symbolic/README.md).
 
 Os objetivos e as leituras originais abaixo continuam valendo. As práticas com ferramentas ou conjuntos maiores ficam como extensão após o laboratório inicial.

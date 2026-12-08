@@ -10,6 +10,14 @@
 
 **Você pode avançar quando:** Documente o orçamento, a temperatura e como a variação muda ao alterar a vizinhança ou a taxa de resfriamento.
 
+### UFV e Machine Learning A–Z nesta semana
+
+- **UFV:** [ELT574](../ufv/ELT574.md), pp. 150–154, para estudar sensibilidade à inicialização no K-means. Isso é analogia de otimização, não recozimento ou ACO.
+- **[Machine Learning A–Z](../ufv/MACHINE-LEARNING-A-Z.md):** Agrupamento e avaliação. Rode o K-means com mais de uma inicialização como contraste; no percurso do notebook, compare métodos com o mesmo orçamento.
+- **Antes de marcar como feita:** Separe o que veio da inicialização, da vizinhança e do orçamento, sem afirmar que são algoritmos equivalentes.
+
+Se já começou o assunto, pule só a parte que consegue demonstrar sem consultar e faça a prática que ficou pendente. As páginas são físicas, no volume consolidado quando indicado; ELT573 usa a apostila separada.
+
 **Próxima etapa:** [Semana 12: É possível evoluir os pesos de uma rede?](../week12-evolutionary/README.md).
 
 Os objetivos e as leituras originais abaixo continuam valendo. As práticas com ferramentas ou conjuntos maiores ficam como extensão após o laboratório inicial.

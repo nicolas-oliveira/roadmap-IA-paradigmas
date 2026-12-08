@@ -10,6 +10,14 @@
 
 **Você pode avançar quando:** Mostre uma hipótese rejeitada por falhar num negativo e teste uma relação sobre entidades novas.
 
+### UFV e Machine Learning A–Z nesta semana
+
+- **UFV:** [ELT571](../ufv/ELT571.md), pp. 8–11, para a ideia de representação simbólica. A leitura de ILP desta semana é o complemento específico.
+- **[Machine Learning A–Z](../ufv/MACHINE-LEARNING-A-Z.md):** Aprendizagem por regras e, opcionalmente, Apriori/ECLAT para ver outro sentido de «regra». Associação entre itens não é uma regra lógica com conhecimento de fundo.
+- **Antes de marcar como feita:** Dê um exemplo que uma hipótese cobre e um negativo que a elimina; diga qual fato de fundo fez diferença.
+
+Se já começou o assunto, pule só a parte que consegue demonstrar sem consultar e faça a prática que ficou pendente. As páginas são físicas, no volume consolidado quando indicado; ELT573 usa a apostila separada.
+
 **Próxima etapa:** [Semana 05: O que a camada oculta consegue aprender?](../week05-connectionist/README.md).
 
 Os objetivos e as leituras originais abaixo continuam valendo. As práticas com ferramentas ou conjuntos maiores ficam como extensão após o laboratório inicial.

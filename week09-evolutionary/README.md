@@ -10,6 +10,14 @@
 
 **Você pode avançar quando:** Indique o número de avaliações, a distância do ótimo e a variação entre sementes.
 
+### UFV e Machine Learning A–Z nesta semana
+
+- **UFV:** [ELT571](../ufv/ELT571.md), pp. 8–11, para situar o paradigma evolucionário. Para os operadores de um algoritmo genético, siga a teoria da semana.
+- **[Machine Learning A–Z](../ufv/MACHINE-LEARNING-A-Z.md):** Avaliação de algoritmos como prática de comparação. Reaproveite o hábito de fixar semente e comparar métodos; não conte isso como aula de algoritmo genético.
+- **Antes de marcar como feita:** Mostre o ótimo de referência, o orçamento dos dois métodos e um caso em que a evolução não venceu a busca aleatória.
+
+Se já começou o assunto, pule só a parte que consegue demonstrar sem consultar e faça a prática que ficou pendente. As páginas são físicas, no volume consolidado quando indicado; ELT573 usa a apostila separada.
+
 **Próxima etapa:** [Semana 10: Evolua uma expressão que ainda possa explicar](../week10-evolutionary/README.md).
 
 Os objetivos e as leituras originais abaixo continuam valendo. As práticas com ferramentas ou conjuntos maiores ficam como extensão após o laboratório inicial.

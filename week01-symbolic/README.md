@@ -10,6 +10,14 @@
 
 **Você pode avançar quando:** Mostre os fatos que sustentam a conclusão e um caso que continua sem resposta.
 
+### UFV e Machine Learning A–Z nesta semana
+
+- **UFV:** [ELT571](../ufv/ELT571.md), pp. 8–11. Use o panorama dos paradigmas para reconhecer quando uma regra explícita faz sentido.
+- **[Machine Learning A–Z](../ufv/MACHINE-LEARNING-A-Z.md):** Aprendizagem por regras. Compare uma regra que você escreveu com uma regra aprendida de exemplos; elas não têm a mesma origem.
+- **Antes de marcar como feita:** Mostre um caso que a regra não resolve e explique por que não saber é diferente de negar.
+
+Se já começou o assunto, pule só a parte que consegue demonstrar sem consultar e faça a prática que ficou pendente. As páginas são físicas, no volume consolidado quando indicado; ELT573 usa a apostila separada.
+
 **Próxima etapa:** [Semana 02: A mesma conclusão por dois caminhos](../week02-symbolic/README.md).
 
 Os objetivos e as leituras originais abaixo continuam valendo. As práticas com ferramentas ou conjuntos maiores ficam como extensão após o laboratório inicial.

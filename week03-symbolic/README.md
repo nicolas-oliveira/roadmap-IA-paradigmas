@@ -10,6 +10,14 @@
 
 **Você pode avançar quando:** Mostre regras extraídas, ganho da raiz e teste fora do treino.
 
+### UFV e Machine Learning A–Z nesta semana
+
+- **UFV:** [ELT573](../ufv/ELT573.md), material separado sobre árvores e avaliação. Não procure essa leitura no volume consolidado.
+- **[Machine Learning A–Z](../ufv/MACHINE-LEARNING-A-Z.md):** Árvores de decisão e avaliação de classificadores. Compare as regras do ID3 do notebook com as do classificador do curso.
+- **Antes de marcar como feita:** Mostre onde a árvore se dividiu, qual incerteza diminuiu e se o resultado se mantém fora do treino.
+
+Se já começou o assunto, pule só a parte que consegue demonstrar sem consultar e faça a prática que ficou pendente. As páginas são físicas, no volume consolidado quando indicado; ELT573 usa a apostila separada.
+
 **Próxima etapa:** [Semana 04: Aprender uma relação, não decorar nomes](../week04-symbolic/README.md).
 
 Os objetivos e as leituras originais abaixo continuam valendo. As práticas com ferramentas ou conjuntos maiores ficam como extensão após o laboratório inicial.
