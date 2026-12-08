@@ -8,10 +8,7 @@ Este repositório contém um plano de estudo guiado de 12 semanas, dividido nos 
 - Semanas 5-8: IA Conexionista
 - Semanas 9-12: IA Evolucionária
 
-Cada pasta semanal inclui:
-- `README.md`: Instruções semanais
-- `notebook.ipynb`: Exercícios práticos (a serem criados)
-- `theory.md`: Notas teóricas (a serem preenchidas)
+Cada pasta semanal tem um caminho de estudo, uma nota de teoria e um notebook executável com Python 3. Comece pela introdução; os laboratórios são pequenos e independem de GPU, downloads de dados ou bibliotecas externas.
 
 ## Do zero ao avançado com a UFV
 
@@ -19,3 +16,21 @@ Cada pasta semanal inclui:
 - [Machine Learning A–Z](ufv/MACHINE-LEARNING-A-Z.md): exercícios complementares alinhados às ELTs.
 - [Projeto integrador](ufv/PROJETO-INTEGRADOR.md): do baseline à demonstração reproduzível.
 - [Suplemento de LLMs](ufv/LLMS.md): avaliação, recuperação de fontes, ferramentas e papéis.
+
+## Navegue pelas semanas
+
+| Semana | Laboratório |
+| --- | --- |
+| 00 | [O que muda quando o problema muda?](week00-introduction/README.md) |
+| 01 | [Regras explícitas e evidência incompleta](week01-symbolic/README.md) |
+| 02 | [A mesma conclusão por dois caminhos](week02-symbolic/README.md) |
+| 03 | [Como uma árvore vira regra](week03-symbolic/README.md) |
+| 04 | [Aprender uma relação, não decorar nomes](week04-symbolic/README.md) |
+| 05 | [O que a camada oculta consegue aprender?](week05-connectionist/README.md) |
+| 06 | [Gradientes e otimizadores sem trocar o problema](week06-connectionist/README.md) |
+| 07 | [Convolução encontra padrões; recorrência carrega estado](week07-connectionist/README.md) |
+| 08 | [Atenção e embeddings sem misturar os papéis](week08-connectionist/README.md) |
+| 09 | [Uma busca genética precisa de comparação](week09-evolutionary/README.md) |
+| 10 | [Evolua uma expressão que ainda possa explicar](week10-evolutionary/README.md) |
+| 11 | [O que o método ganha com o mesmo orçamento?](week11-evolutionary/README.md) |
+| 12 | [É possível evoluir os pesos de uma rede?](week12-evolutionary/README.md) |

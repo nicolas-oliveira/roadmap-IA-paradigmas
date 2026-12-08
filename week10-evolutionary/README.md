@@ -1,5 +1,20 @@
 # Programação genética
 
+## Caminho da semana
+
+**Pré-requisito:** Semana 09 [Uma busca genética precisa de comparação](../week09-evolutionary/README.md).
+
+1. Leia a [nota de teoria](theory.md) e escreva em uma frase o que espera ver no experimento.
+2. Abra o [notebook](notebook.ipynb), rode as células e faça a variação proposta.
+3. Guarde a comparação, o resultado e uma limitação num registro curto.
+
+**Você pode avançar quando:** Entregue uma expressão, erro fora do treino e comparação com o baseline. Separe o objetivo com penalização da métrica de teste.
+
+**Próxima etapa:** [Semana 11: O que o método ganha com o mesmo orçamento?](../week11-evolutionary/README.md).
+
+Os objetivos e as leituras originais abaixo continuam valendo. As práticas com ferramentas ou conjuntos maiores ficam como extensão após o laboratório inicial.
+
+
 ## Objetivos
 - Saiba como os programas podem ser desenvolvidos.
 - Compreender as representações baseadas em árvores e a mutação de programas.

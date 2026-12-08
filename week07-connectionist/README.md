@@ -1,5 +1,20 @@
 # CNNs e RNNs
 
+## Caminho da semana
+
+**Pré-requisito:** Semana 06 [Gradientes e otimizadores sem trocar o problema](../week06-connectionist/README.md).
+
+1. Leia a [nota de teoria](theory.md) e escreva em uma frase o que espera ver no experimento.
+2. Abra o [notebook](notebook.ipynb), rode as células e faça a variação proposta.
+3. Guarde a comparação, o resultado e uma limitação num registro curto.
+
+**Você pode avançar quando:** Mostre quais posições respondem à borda e por que inverter a sequência muda o estado final.
+
+**Próxima etapa:** [Semana 08: Atenção e embeddings sem misturar os papéis](../week08-connectionist/README.md).
+
+Os objetivos e as leituras originais abaixo continuam valendo. As práticas com ferramentas ou conjuntos maiores ficam como extensão após o laboratório inicial.
+
+
 ## Objetivos
 - Estudar camadas convolucionais, pooling e modelagem temporal.
 - Compreender a modelagem de sequência com RNNs, GRUs e LSTMs.

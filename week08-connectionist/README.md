@@ -1,5 +1,20 @@
 # Transformers and Embeddings
 
+## Caminho da semana
+
+**Pré-requisito:** Semana 07 [Convolução encontra padrões; recorrência carrega estado](../week07-connectionist/README.md).
+
+1. Leia a [nota de teoria](theory.md) e escreva em uma frase o que espera ver no experimento.
+2. Abra o [notebook](notebook.ipynb), rode as células e faça a variação proposta.
+3. Guarde a comparação, o resultado e uma limitação num registro curto.
+
+**Você pode avançar quando:** Mostre os pesos, confira a invariância à permutação conjunta e explique por que o exemplo posicional não é uma implementação completa de Transformer.
+
+**Próxima etapa:** [Semana 09: Uma busca genética precisa de comparação](../week09-evolutionary/README.md).
+
+Os objetivos e as leituras originais abaixo continuam valendo. As práticas com ferramentas ou conjuntos maiores ficam como extensão após o laboratório inicial.
+
+
 ## Objetivos
 - Aprender a arquitetura do Transformer e a autoatenção.
 - Explorar os embeddings de palavras e frases (Word2Vec, GloVe, BERT).
