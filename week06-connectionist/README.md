@@ -1,5 +1,20 @@
 # Redes profundas
 
+## Caminho da semana
+
+**Pré-requisito:** Semana 05 [O que a camada oculta consegue aprender?](../week05-connectionist/README.md).
+
+1. Leia a [nota de teoria](theory.md) e escreva em uma frase o que espera ver no experimento.
+2. Abra o [notebook](notebook.ipynb), rode as células e faça a variação proposta.
+3. Guarde a comparação, o resultado e uma limitação num registro curto.
+
+**Você pode avançar quando:** Relate a razão entre gradientes e compare perdas sob o mesmo número de avaliações. O quadrático não é uma rede treinada.
+
+**Próxima etapa:** [Semana 07: Convolução encontra padrões; recorrência carrega estado](../week07-connectionist/README.md).
+
+Os objetivos e as leituras originais abaixo continuam valendo. As práticas com ferramentas ou conjuntos maiores ficam como extensão após o laboratório inicial.
+
+
 ## Objetivos
 - Entenda as redes profundas feedforward e sua otimização.
 - Saiba mais sobre gradientes de fuga, inicialização e normalização de lotes.

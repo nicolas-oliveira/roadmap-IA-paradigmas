@@ -1,5 +1,20 @@
 # Introdução à Inteligência Artificial
 
+## Caminho da semana
+
+**Pré-requisito:** nenhum; basta saber executar Python em um notebook.
+
+1. Leia a [nota de teoria](theory.md) e escreva em uma frase o que espera ver no experimento.
+2. Abra o [notebook](notebook.ipynb), rode as células e faça a variação proposta.
+3. Guarde a comparação, o resultado e uma limitação num registro curto.
+
+**Você pode avançar quando:** Explique por que a mesma acurácia pode esconder custos diferentes e diga quais casos ninguém deveria automatizar.
+
+**Próxima etapa:** [Semana 01: Regras explícitas e evidência incompleta](../week01-symbolic/README.md).
+
+Os objetivos e as leituras originais abaixo continuam valendo. As práticas com ferramentas ou conjuntos maiores ficam como extensão após o laboratório inicial.
+
+
 ## **Objetivos**
 
 - Compreender a definição e o escopo da Inteligência Artificial (IA).

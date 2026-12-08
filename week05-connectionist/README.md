@@ -1,5 +1,20 @@
 # Fundamentos de redes neurais
 
+## Caminho da semana
+
+**Pré-requisito:** Semana 04 [Aprender uma relação, não decorar nomes](../week04-symbolic/README.md).
+
+1. Leia a [nota de teoria](theory.md) e escreva em uma frase o que espera ver no experimento.
+2. Abra o [notebook](notebook.ipynb), rode as células e faça a variação proposta.
+3. Guarde a comparação, o resultado e uma limitação num registro curto.
+
+**Você pode avançar quando:** Diferencie o ganho da não linearidade do efeito de aumentar neurônios. Mostre pelo menos uma métrica fora do treino.
+
+**Próxima etapa:** [Semana 06: Gradientes e otimizadores sem trocar o problema](../week06-connectionist/README.md).
+
+Os objetivos e as leituras originais abaixo continuam valendo. As práticas com ferramentas ou conjuntos maiores ficam como extensão após o laboratório inicial.
+
+
 ## Objetivos
 - Entenda os perceptrons, as funções de ativação e a retropropagação.
 - Aprender sobre o teorema da aproximação universal.

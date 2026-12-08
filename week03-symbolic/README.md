@@ -1,5 +1,20 @@
 # Aprendizagem simbólica
 
+## Caminho da semana
+
+**Pré-requisito:** Semana 02 [A mesma conclusão por dois caminhos](../week02-symbolic/README.md).
+
+1. Leia a [nota de teoria](theory.md) e escreva em uma frase o que espera ver no experimento.
+2. Abra o [notebook](notebook.ipynb), rode as células e faça a variação proposta.
+3. Guarde a comparação, o resultado e uma limitação num registro curto.
+
+**Você pode avançar quando:** Mostre regras extraídas, ganho da raiz e teste fora do treino.
+
+**Próxima etapa:** [Semana 04: Aprender uma relação, não decorar nomes](../week04-symbolic/README.md).
+
+Os objetivos e as leituras originais abaixo continuam valendo. As práticas com ferramentas ou conjuntos maiores ficam como extensão após o laboratório inicial.
+
+
 ## Objetivos
 - Saiba como os sistemas simbólicos realizam a generalização a partir de exemplos.
 - Compreender árvores de decisão, ILP e aprendizagem baseada em conhecimento.

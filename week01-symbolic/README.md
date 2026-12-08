@@ -1,5 +1,20 @@
 # Foundations of Symbolic AI (Fundamentos da IA Simbólica)
 
+## Caminho da semana
+
+**Pré-requisito:** Semana 00 [O que muda quando o problema muda?](../week00-introduction/README.md).
+
+1. Leia a [nota de teoria](theory.md) e escreva em uma frase o que espera ver no experimento.
+2. Abra o [notebook](notebook.ipynb), rode as células e faça a variação proposta.
+3. Guarde a comparação, o resultado e uma limitação num registro curto.
+
+**Você pode avançar quando:** Mostre os fatos que sustentam a conclusão e um caso que continua sem resposta.
+
+**Próxima etapa:** [Semana 02: A mesma conclusão por dois caminhos](../week02-symbolic/README.md).
+
+Os objetivos e as leituras originais abaixo continuam valendo. As práticas com ferramentas ou conjuntos maiores ficam como extensão após o laboratório inicial.
+
+
 ## Objetivos
 
 - Compreender o contexto histórico e os fundamentos teóricos da Inteligência Artificial Simbólica.
