@@ -22,7 +22,7 @@ As referências abaixo usam a numeração visível no curso. Consulte os [materi
 
 ## Laboratórios visuais e interativos
 
-Proposta de estudo autoral, no espírito do Classifier Pro: transformar exemplos do Machine Learning A–Z e os correspondentes da UFV em pequenas aplicações em Pygame ou C. A meta é um laboratório por exemplo, sem duplicar quando os cursos cobrem a mesma pergunta. Não são exigências da ementa oficial nem aplicações já implementadas.
+O eixo do roadmap é conceitual: organizar as grandes áreas da IA, os problemas que elas tratam e os paradigmas usados para resolvê-los. Os laboratórios abaixo são exemplos de apoio, no espírito do Classifier Pro. Pygame ou C são possibilidades para tornar um conceito observável; não constituem uma sequência obrigatória de implementação, exigência da ementa oficial ou catálogo de aplicações prontas.
 
 - **Classificação (ELT574, semana 05 e seção 10 da Udemy):** inserir pontos rotulados à mão em um plano e mostrar a fronteira de decisão que a rede aprendeu. Começar com pontos separáveis por uma reta, depois testar um círculo ou XOR. Referência visual: [Neural Network Playground](https://playground.tensorflow.org/).
 - **Otimização (semana 06):** comparar, por exemplo, SGD e Adam no mesmo problema, mantendo os dados e a inicialização fixos. Mudar um controle por vez e comparar a curva de perda.
@@ -30,4 +30,4 @@ Proposta de estudo autoral, no espírito do Classifier Pro: transformar exemplos
 
 **O que os exemplos têm em comum:** usar a simulação como bancada digital. Um pêndulo simulado permite observar a física ao variar parâmetros, mesmo sem agente aprendendo. Um drone virtual ou braço robótico virtual pode acrescentar um problema de reforço: por exemplo, pousar num alvo ou alcançar um ponto sob uma regra de recompensa. O objetivo é enxergar a diferença entre a física do ambiente e o comportamento que o agente aprende, sem depender de construir a máquina real.
 
-Cada laboratório deve mostrar uma mudança observável e terminar com uma explicação de cabeça: o que mudou, por quê e o que o teste não prova.
+Ao fazer um laboratório, procure mostrar uma mudança observável e terminar com uma explicação de cabeça: o que mudou, por quê e o que o teste não prova.
