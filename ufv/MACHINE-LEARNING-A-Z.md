@@ -19,3 +19,13 @@ As referências abaixo usam a numeração visível no curso. Consulte os [materi
 | Semanas 9–12: algoritmos genéticos, programação genética e comparação de buscas | Seção 11 para avaliação, seção 14 para regressão, seção 20 para inicialização e seção 10 para referência por gradiente | Reaproveite as referências de comparação. Os métodos evolucionários seguem no roadmap. |
 
 **Para retomar sem recomeçar:** escolha a primeira prática acima que ainda não consegue explicar e reproduzir. Consulte a base da UFV, faça a prática correspondente da Udemy se houver e feche com o exercício original da semana.
+
+## Laboratórios visuais e interativos
+
+Proposta de estudo autoral, no espírito do Classifier Pro: transformar exemplos do Machine Learning A–Z e os correspondentes da UFV em pequenas aplicações em Pygame ou C. A meta é um laboratório por exemplo, sem duplicar quando os cursos cobrem a mesma pergunta. Não são exigências da ementa oficial nem aplicações já implementadas.
+
+- **Classificação (ELT574, semana 05 e seção 10 da Udemy):** inserir pontos rotulados à mão em um plano e mostrar a fronteira de decisão que a rede aprendeu. Começar com pontos separáveis por uma reta, depois testar um círculo ou XOR. Referência visual: [Neural Network Playground](https://playground.tensorflow.org/).
+- **Otimização (semana 06):** comparar, por exemplo, SGD e Adam no mesmo problema, mantendo os dados e a inicialização fixos. Mudar um controle por vez e comparar a curva de perda.
+- **Reforço (ELT574 e seção 23 da Udemy):** começar com uma grade em que o agente aprende a chegar a um objetivo. Mudar a recompensa e observar o comportamento. Uma versão em simulador 3D, como um drone virtual pousando, é uma extensão opcional, sem depender de hardware físico.
+
+Cada laboratório deve mostrar uma mudança observável e terminar com uma explicação de cabeça: o que mudou, por quê e o que o teste não prova.
