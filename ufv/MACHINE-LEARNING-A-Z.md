@@ -28,4 +28,6 @@ Proposta de estudo autoral, no espírito do Classifier Pro: transformar exemplos
 - **Otimização (semana 06):** comparar, por exemplo, SGD e Adam no mesmo problema, mantendo os dados e a inicialização fixos. Mudar um controle por vez e comparar a curva de perda.
 - **Reforço (ELT574 e seção 23 da Udemy):** começar com uma grade em que o agente aprende a chegar a um objetivo. Mudar a recompensa e observar o comportamento. Uma versão em simulador 3D, como um drone virtual pousando, é uma extensão opcional, sem depender de hardware físico.
 
+**O que os exemplos têm em comum:** usar a simulação como bancada digital. Um pêndulo simulado permite observar a física ao variar parâmetros, mesmo sem agente aprendendo. Um drone virtual ou braço robótico virtual pode acrescentar um problema de reforço: por exemplo, pousar num alvo ou alcançar um ponto sob uma regra de recompensa. O objetivo é enxergar a diferença entre a física do ambiente e o comportamento que o agente aprende, sem depender de construir a máquina real.
+
 Cada laboratório deve mostrar uma mudança observável e terminar com uma explicação de cabeça: o que mudou, por quê e o que o teste não prova.
